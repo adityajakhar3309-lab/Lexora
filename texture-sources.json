@@ -1,0 +1,66 @@
+{
+  "projection": "equirectangular; longitude -180 to 180 left to right; latitude 90 to -90 top to bottom",
+  "assets": [
+    {
+      "file": "earth-nasa-day-original.jpg",
+      "role": "daytime surface albedo",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/january/world.200401.3x5400x2700.jpg",
+      "source_page": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+      "credit": "NASA Earth Observatory, Blue Marble: Next Generation; January 2004 MODIS composite",
+      "treatment": "Original downloaded bytes, unchanged.",
+      "dimensions": [
+        5400,
+        2700
+      ],
+      "mode": "RGB",
+      "bytes": 1884678,
+      "sha256": "99f5faad74efe985fbf1714c8be7296ca9999759a1215b65f99b7f1df278dde5"
+    },
+    {
+      "file": "earth-nasa-clouds-original.jpg",
+      "role": "cloud luminance/opacity map; black=clear, white=dense cloud",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/cloud_combined_2048.jpg",
+      "source_page": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+      "credit": "NASA Goddard Space Flight Center; Blue Marble 2002. Reto Stöckli; enhancements by Robert Simmon.",
+      "treatment": "Original downloaded bytes, unchanged. Interpret luminance as cloud opacity in renderer. Historical composite, not current weather.",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 829367,
+      "sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793"
+    },
+    {
+      "file": "earth-nasa-night-original.jpg",
+      "role": "nighttime surface color",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_01deg.jpg",
+      "source_page": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/",
+      "credit": "NASA Earth Observatory, Black Marble 2016.",
+      "treatment": "Original downloaded bytes, unchanged.",
+      "dimensions": [
+        3600,
+        1800
+      ],
+      "mode": "RGB",
+      "bytes": 779638,
+      "sha256": "d87de751a264e4f8ff69c68de5dab9606daee87a6f15ae743c93200743bd7ec1"
+    },
+    {
+      "file": "earth-nasa-night-mask.jpg",
+      "role": "city-light emission luminance",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144897/BlackMarble_2016_01deg_gray.jpg",
+      "source_page": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/",
+      "credit": "NASA Earth Observatory, Black Marble 2016, grayscale.",
+      "treatment": "Original downloaded bytes, unchanged. Multiply grayscale by desired warm-light color and night-side visibility in renderer.",
+      "dimensions": [
+        3600,
+        1800
+      ],
+      "mode": "L",
+      "bytes": 365655,
+      "sha256": "4d2158f59123dadf0696a1cf8909c45018a1de8d0daab40da04122a5aa7f27c6"
+    }
+  ],
+  "provenance": "Official NASA textures used to construct a new 3D render. These are not Higgsfield-generated assets and are not the user reference image. No height/displacement map included; do not interpret albedo brightness as measured elevation."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "lexora-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5",
+    "@fontsource/inter": "^5",
+    "@fontsource/playfair-display": "^5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9.0",
+    "vite": "^6.4.0",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}

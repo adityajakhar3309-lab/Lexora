@@ -1,0 +1,6 @@
+Earth imagery: NASA Earth Observatory / NASA Goddard Space Flight Center.
+Day: Blue Marble Next Generation, January 2004.
+Clouds: Blue Marble 2002; Reto Stöckli, enhancements by Robert Simmon.
+Night: Black Marble 2016.
+
+These historical source maps are used in a new cinematic 3D illustration; they are not live satellite data or current weather. Original files are retained unchanged. Complete source URLs and hashes are in texture-sources.json.
